@@ -1,5 +1,4 @@
-import mongoose from "mongoose";
-import { profile } from "node:console";
+import mongoose from "mongoose"; 
 
 const profileSchema = new mongoose.Schema({
     name: { type: String, required: true},
